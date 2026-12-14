@@ -63,7 +63,12 @@ version of the site stays up.
 
 ## To do
 
-- Add the real Wolf Wise stat (the placeholder text says "PLACEHOLDER").
-- Confirm the @WolfWiseStats link and Ellie Anderson's link.
-- Replace the Spotify and Amazon Music search links with the show's real pages.
-- Hosting and automatic daily updates (GitHub + Netlify).
+- Confirm Ellie Anderson's link (currently her Psychology Today profile).
+- Move dadsanddunks.com from Squarespace to this site.
+
+## Updating the Stat of the Week
+
+In `src/data/site.json`, under `"stat"`, change `player`, `headline`,
+`number`, `numberLabel` and `explanation`, and set `creditUrl` to the link of
+the Wolf Wise post. Then save the change to GitHub, and the site updates in
+about 2 minutes.

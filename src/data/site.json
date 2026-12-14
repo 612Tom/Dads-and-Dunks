@@ -24,13 +24,13 @@
 
   "stat": {
     "player": "Bones Hyland",
-    "headline": "PLACEHOLDER: paste the Wolf Wise stat here",
-    "number": "??",
-    "numberLabel": "PLACEHOLDER: what the number means",
-    "explanation": "PLACEHOLDER: one or two plain-English sentences on why this stat matters.",
+    "headline": "Bones Hyland leads the NBA in December threes",
+    "number": "27",
+    "numberLabel": "threes made in December (27 of 50, 54%)",
+    "explanation": "Bones has made more than half of his three-point tries this month, and eight more threes than any other player in the league through Dec. 13. Good shooters usually make a bit over a third of their threes, so this is a real hot streak off the bench.",
     "creditName": "Wolf Wise Statistics",
     "creditHandle": "@WolfWiseStats",
-    "creditUrl": "https://x.com/WolfWiseStats"
+    "creditUrl": "https://x.com/WolfWiseStats/status/2132532320444068124"
   },
 
   "sponsors": {
