@@ -49,6 +49,18 @@ npm run dev
 
 Then open http://localhost:4321 in a browser. Press Ctrl+C in PowerShell to stop.
 
+## Hosting (GitHub Pages, free)
+
+The site's files are stored on GitHub, and GitHub also puts the site online.
+The instructions are in `.github/workflows/publish.yml`. The site is rebuilt:
+
+- every morning at 7am Central, so new episodes show up on their own
+- every time a change is sent to GitHub
+- whenever you press **Actions → Publish site → Run workflow** on GitHub
+
+If a build ever fails (for example, the podcast feed is down), the last good
+version of the site stays up.
+
 ## To do
 
 - Add the real Wolf Wise stat (the placeholder text says "PLACEHOLDER").
