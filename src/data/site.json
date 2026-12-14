@@ -1,0 +1,54 @@
+{
+  "name": "Dads and Dunks",
+  "tagline": "Your to-the-point Wolves talk podcast",
+  "description": "A Minnesota Timberwolves podcast for fans who can't watch every game or follow every stat. Tom and Josh cover the players, the stats and the storylines that define each week, without the extra noise. New episodes every week of the season.",
+  "email": "dadsanddunks@gmail.com",
+  "rssFeed": "https://anchor.fm/s/10ada71a8/podcast/rss",
+  "youtubeChannelId": "UCgfOeASUso0f7fQjDzU_UaQ",
+
+  "platforms": [
+    { "name": "Spotify", "url": "https://open.spotify.com/search/Dads%20and%20Dunks/podcasts" },
+    { "name": "Apple Podcasts", "url": "https://podcasts.apple.com/us/podcast/id1859245344" },
+    { "name": "YouTube", "url": "https://www.youtube.com/@DadsAndDunks" },
+    { "name": "Amazon Music", "url": "https://music.amazon.com/search/Dads%20and%20Dunks" },
+    { "name": "iHeartRadio", "url": "https://www.iheart.com/podcast/311284992/" }
+  ],
+
+  "segments": [
+    "Weekly Tip-Off",
+    "Wolf Wise Stat of the Week",
+    "Howl or Foul",
+    "One Big Thing",
+    "Helping the Pack"
+  ],
+
+  "stat": {
+    "player": "Bones Hyland",
+    "headline": "PLACEHOLDER: paste the Wolf Wise stat here",
+    "number": "??",
+    "numberLabel": "PLACEHOLDER: what the number means",
+    "explanation": "PLACEHOLDER: one or two plain-English sentences on why this stat matters.",
+    "creditName": "Wolf Wise Statistics",
+    "creditHandle": "@WolfWiseStats",
+    "creditUrl": "https://x.com/WolfWiseStats"
+  },
+
+  "sponsors": {
+    "current": [
+      {
+        "name": "Ellie Anderson Psychotherapy",
+        "blurb": "Therapy for individuals, couples and families in Minneapolis. Hear Ellie's message in every episode.",
+        "url": "https://www.psychologytoday.com/us/therapists/ellie-biglow-anderson-minneapolis-mn/216243"
+      }
+    ],
+    "past": []
+  },
+
+  "event": {
+    "title": "Dads and Dunks Live",
+    "when": "Summer 2027",
+    "where": "Location coming soon",
+    "details": "We're planning our first live show. Date, venue and tickets will be posted here.",
+    "ticketUrl": ""
+  }
+}

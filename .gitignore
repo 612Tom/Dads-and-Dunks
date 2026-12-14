@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.astro/
+.env
+.claude/
+# original logo file (the site uses public/logo.png)
+Untitled design*.png

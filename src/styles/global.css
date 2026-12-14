@@ -1,0 +1,89 @@
+/* Site colors and type, taken from the Dads & Dunks logo.
+   Change a color here and it changes everywhere. */
+:root {
+  --sky: #5e9bcc;      /* logo blue */
+  --sky-deep: #3f7fb4;
+  --sky-pale: #e4eff8;
+  --cream: #f1eee4;    /* logo cream */
+  --cream-soft: #f8f6f0;
+  --yellow: #eecb3f;   /* logo yellow */
+  --navy: #13294b;     /* dark text and footer */
+  --ink: #1b2533;
+  --muted: #5b6777;
+  --line: #e3ded0;
+  --radius: 16px;
+  --display: 'Oswald', 'Arial Narrow', Impact, sans-serif;
+  --body: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--cream-soft);
+}
+img, iframe, audio { max-width: 100%; display: block; }
+a { color: var(--sky-deep); }
+h1, h2, h3 {
+  font-family: var(--display);
+  font-weight: 700;
+  line-height: 1.1;
+  text-transform: uppercase;
+  color: var(--navy);
+  margin: 0 0 0.5em;
+}
+h1 { font-size: clamp(2.1rem, 6.5vw, 3.6rem); }
+h2 { font-size: clamp(1.7rem, 5vw, 2.4rem); }
+h3 { font-size: 1.15rem; }
+
+.wrap { width: min(980px, 100% - 2.5rem); margin-inline: auto; }
+.section { padding: 3.5rem 0; }
+.section-title::after {
+  content: '';
+  display: block;
+  width: 56px;
+  height: 6px;
+  margin-top: 0.5rem;
+  border-radius: 3px;
+  background: var(--yellow);
+}
+.muted { color: var(--muted); }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1.15rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: transform 0.12s ease, background 0.12s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-navy { background: var(--navy); color: var(--cream); }
+.btn-navy:hover { background: #1c3a68; }
+.btn-yellow { background: var(--yellow); color: var(--navy); }
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.video {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000;
+}
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+audio { width: 100%; }
+
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }

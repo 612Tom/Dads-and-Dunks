@@ -1,0 +1,12 @@
+---
+import site from '../data/site.json';
+---
+<div class="listen">
+  {site.platforms.map((p) => (
+    <a class="btn btn-navy" href={p.url} target="_blank" rel="noopener">{p.name}</a>
+  ))}
+</div>
+
+<style>
+  .listen { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+</style>

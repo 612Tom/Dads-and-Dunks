@@ -1,0 +1,57 @@
+# Dads and Dunks website
+
+The whole site is one scrolling page:
+
+1. **Top:** logo, show description, listen-on buttons
+2. **Latest episode:** video (or audio) and summary
+3. **Episodes:** every episode, newest first. Tap one to read about it and listen.
+4. **Wolf Wise Stat of the Week**
+5. **Sponsors:** plus "Advertise with us"
+6. **Events:** live show placeholder
+7. **Contact:** email, in the footer
+
+It's built with a free tool called Astro, which turns the files in this folder
+into a plain web page.
+
+## What updates itself
+
+Every time the site is built, it reads the podcast RSS feed (Spotify for
+Creators) and the YouTube channel feed.
+
+- **Summaries:** each one is the first 2–3 sentences of the show notes you
+  write when you publish the episode. To change a summary, edit the show notes
+  in Spotify for Creators.
+- **Players:** if an episode is on YouTube with the same title, the site shows
+  the video. Otherwise it shows an audio player. YouTube Shorts are ignored.
+
+## What you update by hand
+
+Everything is in **one file: `src/data/site.json`**. Open it in Notepad, change
+the words between the quote marks, and save. Keep the quote marks and commas.
+
+| To change | Look for |
+|---|---|
+| Stat of the Week (weekly) | `"stat"` |
+| Sponsors | `"sponsors"`. Move an old sponsor from `"current"` to `"past"`. |
+| Live show details and ticket link | `"event"` |
+| Listen-on buttons | `"platforms"` |
+| Show description, email | the top of the file |
+
+Colors and fonts are in `src/styles/global.css`. The logo is `public/logo.png`.
+
+## Preview on this computer
+
+Open PowerShell in this folder and run:
+
+```powershell
+npm run dev
+```
+
+Then open http://localhost:4321 in a browser. Press Ctrl+C in PowerShell to stop.
+
+## To do
+
+- Add the real Wolf Wise stat (the placeholder text says "PLACEHOLDER").
+- Confirm the @WolfWiseStats link and Ellie Anderson's link.
+- Replace the Spotify and Amazon Music search links with the show's real pages.
+- Hosting and automatic daily updates (GitHub + Netlify).

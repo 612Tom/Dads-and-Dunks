@@ -1,0 +1,65 @@
+---
+// The frame around the page: a slim menu bar and the footer.
+import '@fontsource/oswald/500.css';
+import '@fontsource/oswald/700.css';
+import '../styles/global.css';
+import site from '../data/site.json';
+
+const pageTitle = `${site.name} | ${site.tagline}`;
+const logo = `${import.meta.env.BASE_URL.replace(/\/?$/, '/')}logo.png`;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={site.description} />
+    <link rel="icon" type="image/png" href={logo} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={site.description} />
+    <meta property="og:image" content={new URL(logo, Astro.site)} />
+    <link rel="alternate" type="application/rss+xml" title="Dads and Dunks podcast" href={site.rssFeed} />
+  </head>
+  <body>
+    <div class="topband">Minnesota Timberwolves podcast <span>·</span> New episodes every week</div>
+    <main><slot /></main>
+
+    <footer class="foot" id="contact">
+      <div class="wrap">
+        <h2>Get in touch</h2>
+        <p>Questions, feedback, a fan question for Howl or Foul, or sponsorship:</p>
+        <a class="btn btn-yellow" href={`mailto:${site.email}`}>{site.email}</a>
+        <p class="fine">
+          An independent fan podcast. Not affiliated with the Minnesota Timberwolves or the NBA.
+          © {new Date().getFullYear()} Dads and Dunks.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .topband {
+    background: var(--navy);
+    color: var(--cream);
+    border-bottom: 4px solid var(--yellow);
+    text-align: center;
+    font-family: var(--display);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.9rem;
+    padding: 0.75rem 1rem;
+  }
+  .topband span { color: var(--yellow); margin: 0 0.4rem; }
+
+  .foot {
+    background: var(--navy);
+    color: var(--cream);
+    padding: 3rem 0 2.5rem;
+    text-align: center;
+  }
+  .foot h2 { color: var(--cream); }
+  .foot p { margin: 0 0 1rem; }
+  .fine { opacity: 0.65; font-size: 0.85rem; margin-top: 2rem !important; }
+</style>

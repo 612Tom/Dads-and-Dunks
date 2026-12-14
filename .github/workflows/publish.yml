@@ -1,0 +1,72 @@
+# Builds the website and puts it online.
+# Runs: whenever a change is saved to GitHub, every morning (to pick up new
+# episodes), and whenever you press "Run workflow" on GitHub's Actions tab.
+
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 13 * * *' # every day at 7am Central (8am during daylight saving)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build the site (reads the podcast and YouTube feeds)
+        run: npm run build
+        env:
+          # Temporary address: https://<your-github-name>.github.io/<repo-name>/
+          # When the domain moves over, change these two lines to:
+          #   SITE_URL: https://www.dadsanddunks.com
+          #   SITE_BASE: /
+          SITE_URL: https://${{ github.repository_owner }}.github.io
+          SITE_BASE: /${{ github.event.repository.name }}
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      # GitHub pauses daily jobs on projects with no changes for 60 days
+      # (for example, in the off-season). This saves a tiny note every
+      # ~45 quiet days so the daily episode check never gets paused.
+      - name: Keep the daily check switched on
+        if: github.event_name == 'schedule'
+        run: |
+          last=$(git log -1 --format=%ct)
+          if [ $(( $(date +%s) - last )) -gt $(( 45 * 86400 )) ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit --allow-empty -m "Keep daily episode check active"
+            git push
+          fi
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
