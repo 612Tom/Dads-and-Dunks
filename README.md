@@ -64,7 +64,8 @@ version of the site stays up.
 ## To do
 
 - Confirm Ellie Anderson's link (currently her Psychology Today profile).
-- Move dadsanddunks.com from Squarespace to this site.
+- Tick "Enforce HTTPS" in GitHub Pages settings once it is available.
+- Cancel the Squarespace website plan (NOT the domain, which renews separately).
 
 ## Updating the Stat of the Week
 
