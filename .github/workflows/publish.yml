@@ -39,7 +39,7 @@ jobs:
           # The site's address. (Before the domain moved over, these were
           # https://${{ github.repository_owner }}.github.io and
           # /${{ github.event.repository.name }}.)
-          SITE_URL: https://www.dadsanddunks.com
+          SITE_URL: https://dadsanddunks.com
           SITE_BASE: /
 
       - uses: actions/upload-pages-artifact@v3
