@@ -35,6 +35,7 @@ the words between the quote marks, and save. Keep the quote marks and commas.
 | Sponsors | `"sponsors"`. Move an old sponsor from `"current"` to `"past"`. |
 | Live show details and ticket link | `"event"` |
 | Listen-on buttons | `"platforms"` |
+| Helping the Pack organization | `"helpingThePack"` |
 | Show description, email | the top of the file |
 
 Colors and fonts are in `src/styles/global.css`. The logo is `public/logo.png`.

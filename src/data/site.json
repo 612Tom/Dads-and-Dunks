@@ -14,13 +14,13 @@
     { "name": "iHeartRadio", "url": "https://www.iheart.com/podcast/311284992/" }
   ],
 
-  "segments": [
-    "Weekly Tip-Off",
-    "Wolf Wise Stat of the Week",
-    "Howl or Foul",
-    "One Big Thing",
-    "Helping the Pack"
-  ],
+  "helpingThePack": {
+    "name": "InSports Foundation",
+    "blurb": "All kids deserve an equal opportunity to play sports. The InSports Foundation is a Minnesota nonprofit that helps kids get in the game, with financial help and sports opportunities for local youth.",
+    "donateUrl": "https://www.givemn.org/organization/In-Sports-Foundation",
+    "donateLabel": "Donate on GiveMN",
+    "websiteUrl": "https://insportsfoundation.org/"
+  },
 
   "stat": {
     "player": "Bones Hyland",
